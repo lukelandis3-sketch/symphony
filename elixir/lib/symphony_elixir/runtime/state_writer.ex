@@ -107,7 +107,7 @@ defmodule SymphonyElixir.Runtime.StateWriter do
          :ok <- File.chmod(output, 0o600) do
       :ok
     else
-      {:error, reason} = error ->
+      {:error, _reason} = error ->
         File.rm(tmp)
         error
 
